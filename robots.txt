@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /private/flag_1s_h3re.html
